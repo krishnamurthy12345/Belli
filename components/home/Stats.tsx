@@ -10,17 +10,17 @@ import {
 
 const stats = [
   {
-    value: "10+",
+    value: "22+",
     label: "Years of Experience",
     icon: ShieldCheck,
   },
   {
-    value: "2,500+",
+    value: "1000+",
     label: "Investors Guided",
     icon: Users,
   },
   {
-    value: "₹100Cr+",
+    value: "₹50Cr+",
     label: "Investments Managed",
     icon: WalletCards,
   },
