@@ -204,8 +204,123 @@ export default function OurStory() {
               </div>
             </div>
           </div>
-      </div>
-    </motion.div>
+        </div>
+      </motion.div>
+
+        {/* =====================================================
+            THE STORY OF BELLIS CAPITAL (Official Heritage)
+        ===================================================== */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.7 }}
+          className="mb-24 overflow-hidden rounded-[32px] border border-[var(--border-color)] bg-white p-8 shadow-[0_20px_60px_rgba(10,10,10,0.06)] sm:p-12 lg:p-14"
+        >
+          <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+            <div>
+              <div className="flex items-center gap-3">
+                <span className="gold-line" />
+                <span className="text-xs font-bold uppercase tracking-[0.22em] text-[var(--color-primary)]">
+                  Brand Heritage
+                </span>
+              </div>
+
+              <h2 className="mt-4 text-3xl font-bold tracking-tight text-[var(--color-dark)] sm:text-4xl">
+                The Story of <span className="text-[var(--color-primary)]">Bellis Capital</span>
+              </h2>
+
+              <div className="mt-8 space-y-6">
+                {/* 1. Auspiciousness of Friday & Silver */}
+                <div className="flex items-start gap-4">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[var(--color-primary)]/10 text-[var(--color-primary)]">
+                    <span className="text-lg">❖</span>
+                  </div>
+                  <div>
+                    <h3 className="text-base font-bold text-[var(--color-dark)]">
+                      Rooted in Trust &amp; Prosperity (Nanayam)
+                    </h3>
+                    <p className="mt-1 text-sm leading-7 text-[var(--text-color-muted)]">
+                      <strong>“Bellis”</strong> represents the auspiciousness of <strong>Friday (Belli)</strong> and the purity of <strong>Silver (Belli)</strong>. It is a name deeply rooted in unwavering trust and financial prosperity.
+                    </p>
+                  </div>
+                </div>
+
+                {/* 2. Over two decades (22+ years) */}
+                <div className="flex items-start gap-4">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[var(--color-secondary)]/10 text-[var(--color-secondary)]">
+                    <span className="text-lg">❖</span>
+                  </div>
+                  <div>
+                    <h3 className="text-base font-bold text-[var(--color-dark)]">
+                      Over Two Decades (22+ Years) of Market Cycles
+                    </h3>
+                    <p className="mt-1 text-sm leading-7 text-[var(--text-color-muted)]">
+                      Navigating bull and bear markets with disciplined wisdom, risk preservation, and generational wealth compounding since 2004.
+                    </p>
+                  </div>
+                </div>
+
+                {/* 3. SEBI Registered & Authorized */}
+                <div className="flex items-start gap-4">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-emerald-500/10 text-emerald-600">
+                    <span className="text-lg">❖</span>
+                  </div>
+                  <div>
+                    <h3 className="text-base font-bold text-[var(--color-dark)]">
+                      SEBI Registered &amp; Exchange Authorized
+                    </h3>
+                    <p className="mt-1 text-sm leading-7 text-[var(--text-color-muted)]">
+                      SEBI Registered Mutual Fund (MF), Portfolio Management Services (PMS), Specialised Investment Fund (SIF), Alternative Investment Fund (AIF), and Distributor. Authorized Person for <strong>NSE, BSE, and MCX</strong>.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Regulatory Authority Badges Box */}
+            <div className="flex flex-col justify-between rounded-3xl border border-[var(--border-color)] bg-[var(--color-light)] p-8">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.2em] text-[var(--color-secondary)]">
+                  Authorized Market Access
+                </p>
+                <h4 className="mt-2 text-xl font-bold text-[var(--color-dark)]">
+                  Trading &amp; Investment Affiliations
+                </h4>
+                <p className="mt-2 text-xs leading-5 text-[var(--text-color-muted)]">
+                  Licensed and authorized across India&apos;s premier stock and commodity exchanges.
+                </p>
+              </div>
+
+              {/* Badges */}
+              <div className="mt-6 grid grid-cols-3 gap-3">
+                <div className="flex flex-col items-center justify-center rounded-2xl border border-[var(--border-color)] bg-white p-4 shadow-sm text-center">
+                  <span className="font-extrabold tracking-wider text-rose-600 text-lg sm:text-xl">NSE</span>
+                  <span className="text-[10px] font-medium text-[var(--text-color-muted)] mt-1">National Stock Exchange</span>
+                </div>
+
+                <div className="flex flex-col items-center justify-center rounded-2xl border border-[var(--border-color)] bg-white p-4 shadow-sm text-center">
+                  <span className="font-extrabold tracking-wider text-blue-600 text-lg sm:text-xl">BSE</span>
+                  <span className="text-[10px] font-medium text-[var(--text-color-muted)] mt-1">Bombay Stock Exchange</span>
+                </div>
+
+                <div className="flex flex-col items-center justify-center rounded-2xl border border-[var(--border-color)] bg-white p-4 shadow-sm text-center">
+                  <span className="font-extrabold tracking-wider text-amber-600 text-lg sm:text-xl">MCX</span>
+                  <span className="text-[10px] font-medium text-[var(--text-color-muted)] mt-1">Multi Commodity Exchange</span>
+                </div>
+              </div>
+
+              <div className="mt-6 rounded-2xl bg-white p-4 text-center border border-[var(--border-color)]">
+                <p className="text-xs font-bold text-[var(--color-dark)]">
+                  SEBI Reg. MF &bull; PMS &bull; Distributor
+                </p>
+                <p className="text-[11px] text-[var(--text-color-muted)] mt-0.5">
+                  Full Regulatory Compliance &bull; Client Capital Security
+                </p>
+              </div>
+            </div>
+          </div>
+        </motion.div>
 
         {/* =====================================================
             OUR STORY

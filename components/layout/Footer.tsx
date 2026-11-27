@@ -6,17 +6,17 @@ import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
 
 const footerLinks = {
   Strategies: [
-    { label: "Multi-Asset SIPs", href: "/sip" },
-    { label: "Equity NFO Advisory", href: "/mutual-funds" },
-    { label: "Fixed Income Alternatives", href: "/mutual-funds" },
-    { label: "Portfolio Review & Rebalancing", href: "/about" },
+    { label: "About Bellis Capital", href: "/about" },
+    { label: "The Investment Strategy", href: "/about#strategy" },
+    { label: "Golden Rules of Investing", href: "/about#golden-rules" },
+    { label: "Our Esteemed Clients", href: "/clients" },
   ],
 
   Education: [
-    { label: "Mutual Fund Vlogs", href: "" },
-    { label: "Market Intelligence", href: "" },
-    { label: "SIP Return Calculators", href: "" },
-    { label: "Economic Outlook", href: "" },
+    { label: "Multi-Asset SIPs", href: "/sip" },
+    { label: "Mutual Funds & PMS", href: "/mutual-funds" },
+    { label: "EMI Calculator", href: "/#journey" },
+    { label: "Client Track Record", href: "/clients" },
   ],
 };
 
@@ -94,7 +94,7 @@ export default function Footer() {
           {/* STRATEGIES */}
           <div>
             <h3 className="text-md font-bold uppercase tracking-[0.2em] text-[var(--bg-color-light)]">
-              Strategies
+              Company &amp; Strategy
             </h3>
             <ul className="mt-6 space-y-4">
               {footerLinks.Strategies.map((link) => (
