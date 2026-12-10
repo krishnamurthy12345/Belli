@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "motion/react";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Sparkles } from "lucide-react";
 import Link from "next/link";
 
 export default function CTA() {
@@ -56,6 +56,19 @@ export default function CTA() {
             >
               Explore Investments
             </Link>
+
+            <a
+              href="https://www.fundsindia.com/b/hdFekl"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-center justify-center gap-2 rounded-full border border-[var(--border-color)] bg-white px-6 py-3.5 text-sm font-semibold text-[var(--color-dark)] shadow-sm transition-all duration-300 hover:border-[var(--color-primary)] hover:bg-[var(--color-primary)] hover:text-white hover:shadow-lg"
+            >
+              <span>Invest Online (FundsIndia)</span>
+              <ArrowUpRight
+                size={16}
+                className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+              />
+            </a>
           </div>
         </motion.div>
       </div>

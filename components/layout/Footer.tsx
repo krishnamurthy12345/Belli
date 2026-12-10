@@ -186,6 +186,81 @@ export default function Footer() {
             </div>
           </div>
         </div>
+
+        {/* =====================================================
+            FUNDSINDIA PARTNER PORTAL & QR CODE SECTION
+        ====================================================== */}
+        <div className="pb-12">
+          <div className="relative overflow-hidden rounded-3xl border border-white/15 bg-white/[0.04] p-6 backdrop-blur-md sm:p-8">
+            <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[var(--color-primary)]/10 blur-3xl" />
+            <div className="pointer-events-none absolute -left-20 -bottom-20 h-64 w-64 rounded-full bg-[var(--color-secondary)]/15 blur-3xl" />
+
+            <div className="relative z-10 flex flex-col items-center justify-between gap-8 md:flex-row">
+              <div className="max-w-2xl text-center md:text-left">
+                <div className="inline-flex items-center gap-2 rounded-full border border-[var(--color-secondary)]/30 bg-[var(--color-secondary)]/10 px-3.5 py-1 text-xs font-semibold text-[var(--color-secondary)]">
+                  <span className="h-2 w-2 rounded-full bg-[var(--color-secondary)] animate-ping" />
+                  Instant Digital Onboarding
+                </div>
+
+                <h3 className="mt-3 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+                  Start Investing in Mutual Funds{" "}
+                  <span className="text-[var(--color-primary)]">Online in Minutes</span>
+                </h3>
+
+                <p className="mt-2 text-sm leading-6 text-white/75">
+                  Open your zero-paperwork mutual fund account via Bellis Capital&apos;s official FundsIndia partner portal. Scan the QR code with your smartphone camera or click below to get started.
+                </p>
+
+                <div className="mt-5 flex flex-wrap items-center justify-center gap-4 md:justify-start">
+                  <a
+                    href="https://www.fundsindia.com/b/hdFekl"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group inline-flex items-center gap-2 rounded-xl bg-[var(--color-primary)] px-6 py-3 text-xs font-bold uppercase tracking-wider text-white shadow-lg shadow-[var(--color-primary)]/25 transition-all duration-300 hover:-translate-y-0.5 hover:bg-white hover:text-[var(--color-dark)]"
+                  >
+                    <span>Open Free Account &amp; Invest</span>
+                    <ArrowUpRight
+                      size={16}
+                      className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                    />
+                  </a>
+
+                  <span className="text-xs font-medium text-white/50">
+                    Partner Portal: <strong className="text-white/80">fundsindia.com/b/hdFekl</strong>
+                  </span>
+                </div>
+              </div>
+
+              {/* QR Code Card */}
+              <a
+                href="https://www.fundsindia.com/b/hdFekl"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Scan or click to open FundsIndia investment portal"
+                className="group relative flex flex-col items-center rounded-2xl border border-white/20 bg-white p-4 shadow-2xl transition-all duration-300 hover:scale-105 hover:border-[var(--color-primary)]"
+              >
+                <div className="relative h-32 w-32 overflow-hidden rounded-xl bg-white sm:h-36 sm:w-36">
+                  <Image
+                    src="/images/fundsindia-qr.jpg"
+                    alt="Scan FundsIndia QR Code to Invest Online - Bellis Capital"
+                    fill
+                    sizes="144px"
+                    className="object-contain"
+                  />
+                </div>
+                <div className="mt-3 text-center">
+                  <span className="inline-flex items-center gap-1 text-[11px] font-bold text-[var(--color-dark)] group-hover:text-[var(--color-primary)]">
+                    Scan with Phone Camera
+                    <ArrowUpRight size={12} />
+                  </span>
+                  <p className="text-[9px] font-semibold text-slate-500">
+                    FundsIndia Partner Gateway
+                  </p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
 
       {/* =====================================================

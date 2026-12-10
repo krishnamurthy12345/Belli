@@ -4,12 +4,14 @@ import { motion } from "motion/react";
 import { useState } from "react";
 import {
   ArrowRight,
+  ArrowUpRight,
   Mail,
   MapPin,
   MessageCircle,
   Phone,
   Send
 } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
@@ -597,6 +599,116 @@ export default function ContactExperience() {
               </form>
             </motion.div>
           </div>
+         {/* Partner QR Cards - Single Row (FundsIndia & Finfinity) */}
+<div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
+  {/* Card 1: FundsIndia (Mutual Fund Account Setup) */}
+  <div className="flex flex-col justify-between rounded-2xl border border-[var(--border-color)] bg-white p-6 shadow-sm transition-all duration-300 hover:border-[var(--color-primary)]/40 hover:shadow-md">
+    <div>
+      <div className="flex items-center gap-2">
+        <span className="h-2 w-2 animate-pulse rounded-full bg-[var(--color-secondary)]" />
+        <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--color-secondary)]">
+          FundsIndia Partner
+        </p>
+      </div>
+      <h3 className="mt-2 text-lg font-bold text-[var(--color-dark)]">
+        Mutual Fund Account Setup
+      </h3>
+      <p className="mt-1 text-xs leading-5 text-[var(--text-color-muted)]">
+        Begin 100% paperless KYC and mutual fund account setup through our official FundsIndia partner portal.
+      </p>
+    </div>
+
+    <div className="mt-5 flex items-center gap-4 rounded-xl border border-[var(--border-color)] bg-[var(--color-light)] p-3.5">
+      <a
+        href="https://www.fundsindia.com/b/hdFekl"
+        target="_blank"
+        rel="noopener noreferrer"
+        title="Scan or click to open FundsIndia portal"
+        className="group relative h-24 w-24 shrink-0 overflow-hidden rounded-lg border border-[var(--border-color)] bg-white p-1.5 shadow-sm transition-transform hover:scale-105"
+      >
+        <Image
+          src="/images/fundsindia-qr.jpg"
+          alt="FundsIndia Mutual Fund Account Setup QR Code"
+          fill
+          sizes="96px"
+          className="object-contain"
+        />
+      </a>
+
+      <div className="min-w-0 flex-1">
+        <p className="text-xs font-bold text-[var(--color-dark)]">
+          FundsIndia
+        </p>
+        <p className="truncate font-mono text-[10px] text-[var(--text-color-muted)]">
+          fundsindia.com/b/hdFekl
+        </p>
+        <a
+          href="https://www.fundsindia.com/b/hdFekl"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-2.5 inline-flex items-center gap-1.5 rounded-lg bg-[var(--color-dark)] px-3.5 py-2 text-[11px] font-bold text-white transition-all hover:bg-[var(--color-primary)]"
+        >
+          <span>Continue to FundsIndia</span>
+          <ArrowUpRight size={13} />
+        </a>
+      </div>
+    </div>
+  </div>
+
+  {/* Card 2: Finfinity (Explore Loan Offers) */}
+  <div className="flex flex-col justify-between rounded-2xl border border-[var(--border-color)] bg-white p-6 shadow-sm transition-all duration-300 hover:border-[var(--color-primary)]/40 hover:shadow-md">
+    <div>
+      <div className="flex items-center gap-2">
+        <span className="h-2 w-2 animate-pulse rounded-full bg-[var(--color-primary)]" />
+        <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--color-primary)]">
+          Finfinity Partner
+        </p>
+      </div>
+      <h3 className="mt-2 text-lg font-bold text-[var(--color-dark)]">
+        Explore Loan Offers
+      </h3>
+      <p className="mt-1 text-xs leading-5 text-[var(--text-color-muted)]">
+        View tailored personal, home, and business loan offers available through our Finfinity lending partner.
+      </p>
+    </div>
+
+    <div className="mt-5 flex items-center gap-4 rounded-xl border border-[var(--border-color)] bg-[var(--color-light)] p-3.5">
+      <a
+        href="https://www.finfinity.co.in" // Replace with your exact Finfinity partner URL
+        target="_blank"
+        rel="noopener noreferrer"
+        title="Scan or click to open Finfinity portal"
+        className="group relative h-24 w-24 shrink-0 overflow-hidden rounded-lg border border-[var(--border-color)] bg-white p-1.5 shadow-sm transition-transform hover:scale-105"
+      >
+        <Image
+          src="/images/belliss.jpeg" // Finfinity QR image
+          alt="Finfinity Loan Offers QR Code"
+          fill
+          sizes="96px"
+          className="object-contain"
+        />
+      </a>
+
+      <div className="min-w-0 flex-1">
+        <p className="text-xs font-bold text-[var(--color-dark)]">
+          Finfinity
+        </p>
+        <p className="truncate font-mono text-[10px] text-[var(--text-color-muted)]">
+          Scan QR or visit portal
+        </p>
+        <a
+          href="https://www.finfinity.co.in" // Replace with your exact Finfinity partner URL
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-2.5 inline-flex items-center gap-1.5 rounded-lg bg-[var(--color-dark)] px-3.5 py-2 text-[11px] font-bold text-white transition-all hover:bg-[var(--color-primary)]"
+        >
+          <span>Continue to Finfinity</span>
+          <ArrowUpRight size={13} />
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
         </div>
       </section>
 

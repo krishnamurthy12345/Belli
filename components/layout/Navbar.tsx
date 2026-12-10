@@ -68,7 +68,7 @@ export default function Navbar() {
           max-w-7xl
           items-center
           justify-between
-          px-6
+          px-4
           sm:px-10
           lg:px-16
         "
@@ -78,15 +78,16 @@ export default function Navbar() {
         ================================================= */}
         <Link
           href="/"
-          className="group flex items-center gap-3.5"
+          className="group flex items-center gap-2.5 sm:gap-3.5"
           aria-label="Bellis Capital Home"
         >
           <div
             className="
               relative
               flex
-              h-11
-              w-11
+              h-10
+              w-10
+              shrink-0
               items-center
               justify-center
               overflow-hidden
@@ -100,6 +101,8 @@ export default function Navbar() {
               duration-300
               group-hover:scale-105
               group-hover:border-[#EF1454]/70
+              sm:h-11
+              sm:w-11
             "
           >
             <img
@@ -112,7 +115,8 @@ export default function Navbar() {
           <div>
             <div
               className="
-                text-base
+                whitespace-nowrap
+                text-sm
                 font-bold
                 tracking-tight
                 text-white
@@ -220,36 +224,78 @@ export default function Navbar() {
         </div>
 
         {/* =================================================
-            MOBILE HAMBURGER BUTTON
+            MOBILE ACTIONS (GET STARTED + HAMBURGER)
         ================================================= */}
-        <button
-          type="button"
-          onClick={() => setMobileOpen((prev) => !prev)}
-          aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
-          aria-expanded={mobileOpen}
-          className="
-            flex
-            h-11
-            w-11
-            items-center
-            justify-center
-            rounded-xl
-            border
-            border-white/10
-            bg-white/5
-            text-white
-            transition-all
-            duration-300
-            hover:bg-white/10
-            md:hidden
-          "
-        >
-          {mobileOpen ? (
-            <X size={22} className="text-[#EF1454]" />
-          ) : (
-            <Menu size={22} />
-          )}
-        </button>
+        <div className="flex shrink-0 items-center gap-2 md:hidden">
+          <Link
+            href="/contact#contact-details"
+            className="
+              group
+              inline-flex
+              shrink-0
+              items-center
+              gap-1.5
+              whitespace-nowrap
+              rounded-full
+              border
+              border-white/40
+              bg-gradient-to-r
+              from-[#EF1454]
+              to-[#FF477A]
+              px-3
+              py-2
+              text-[10px]
+              font-extrabold
+              uppercase
+              tracking-[0.08em]
+              text-white
+              shadow-[0_0_18px_rgba(239,20,84,0.5)]
+              ring-2
+              ring-white/25
+              transition-all
+              duration-300
+              active:scale-95
+              sm:px-4
+              sm:text-xs
+            "
+          >
+            <span>Get Started</span>
+            <ArrowRight
+              size={13}
+              className="transition-transform duration-300 group-hover:translate-x-0.5"
+            />
+          </Link>
+
+          <button
+            type="button"
+            onClick={() => setMobileOpen((prev) => !prev)}
+            aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-expanded={mobileOpen}
+            className="
+              flex
+              h-10
+              w-10
+              items-center
+              justify-center
+              rounded-xl
+              border
+              border-white/15
+              bg-white/10
+              text-white
+              transition-all
+              duration-300
+              hover:bg-white/20
+              sm:h-11
+              sm:w-11
+            "
+          >
+            {mobileOpen ? (
+              <X size={20} className="text-[#EF1454]" />
+            ) : (
+              <Menu size={20} />
+            )}
+          </button>
+        </div>
       </div>
 
       {/* =================================================
@@ -318,26 +364,42 @@ export default function Navbar() {
               href="/contact#contact-details"
               onClick={() => setMobileOpen(false)}
               className="
+                group
+                relative
                 flex
                 h-12
                 w-full
                 items-center
                 justify-center
-                gap-2
+                gap-2.5
+                overflow-hidden
                 rounded-xl
-                bg-[#EF1454]
+                border
+                border-white/30
+                bg-gradient-to-r
+                from-[#EF1454]
+                via-[#FF2E6E]
+                to-[#EF1454]
                 text-sm
-                font-bold
+                font-extrabold
+                uppercase
+                tracking-[0.12em]
                 text-white
-                shadow-lg
-                shadow-[#EF1454]/30
+                shadow-[0_0_25px_rgba(239,20,84,0.55)]
+                ring-2
+                ring-[#FF477A]/50
                 transition-all
                 duration-300
-                hover:bg-[#FF477A]
+                hover:brightness-110
+                active:scale-[0.99]
               "
             >
+              <span className="h-2 w-2 animate-pulse rounded-full bg-white" />
               <span>Get Started</span>
-              <ArrowRight size={16} />
+              <ArrowRight
+                size={16}
+                className="transition-transform duration-300 group-hover:translate-x-1"
+              />
             </Link>
           </motion.div>
         )}

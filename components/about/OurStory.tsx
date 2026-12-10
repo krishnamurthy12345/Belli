@@ -238,10 +238,10 @@ export default function OurStory() {
                   </div>
                   <div>
                     <h3 className="text-base font-bold text-[var(--color-dark)]">
-                      Rooted in Trust &amp; Prosperity (Nanayam)
+                      Rooted in Legacy, Trust &amp; Prosperity (Nanayam)
                     </h3>
                     <p className="mt-1 text-sm leading-7 text-[var(--text-color-muted)]">
-                      <strong>“Bellis”</strong> represents the auspiciousness of <strong>Friday (Belli)</strong> and the purity of <strong>Silver (Belli)</strong>. It is a name deeply rooted in unwavering trust and financial prosperity.
+                      The name <strong>“Bellis”</strong> honors the family legacy of <strong> Mr. Raja Sekar’s father </strong>. It also draws inspiration from the auspiciousness of Friday (Belli) and the purity of silver (Belli), reflecting enduring values of trust, integrity, and prosperity.
                     </p>
                   </div>
                 </div>
@@ -268,10 +268,10 @@ export default function OurStory() {
                   </div>
                   <div>
                     <h3 className="text-base font-bold text-[var(--color-dark)]">
-                      SEBI Registered &amp; Exchange Authorized
+                      Regulatory Registrations &amp; Exchange Authorizations
                     </h3>
                     <p className="mt-1 text-sm leading-7 text-[var(--text-color-muted)]">
-                      SEBI Registered Mutual Fund (MF), Portfolio Management Services (PMS), Specialised Investment Fund (SIF), Alternative Investment Fund (AIF), and Distributor. Authorized Person for <strong>NSE, BSE, and MCX</strong>.
+                      Bellis Capital offers investment and distribution services across Mutual Funds (MF), Portfolio Management Services (PMS), Specialised Investment Funds (SIF), and Alternative Investment Funds (AIF), subject to applicable regulatory registrations and authorizations.
                     </p>
                   </div>
                 </div>
@@ -310,13 +310,40 @@ export default function OurStory() {
                 </div>
               </div>
 
-              <div className="mt-6 rounded-2xl bg-white p-4 text-center border border-[var(--border-color)]">
-                <p className="text-xs font-bold text-[var(--color-dark)]">
-                  SEBI Reg. MF &bull; PMS &bull; Distributor
-                </p>
-                <p className="text-[11px] text-[var(--text-color-muted)] mt-0.5">
-                  Full Regulatory Compliance &bull; Client Capital Security
-                </p>
+              <div className="mt-6 rounded-2xl bg-white p-4 border border-[var(--border-color)]">
+                <div className="flex items-center justify-between gap-3">
+                  <div>
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-[var(--color-secondary)]">Explore Loan Offers</span>
+                    <p className="text-xs font-bold text-[var(--color-dark)]">Finfinity</p>
+                    {/* <p className="text-[11px] text-[var(--text-color-muted)]">100% Paperless Onboarding</p> */}
+                  </div>
+                  <a
+                                  href="https://www.finfinity.co.in"
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  title="Scan or click to open FundsIndia investment portal"
+                                  className="group relative flex flex-col items-center rounded-2xl border border-white/20 bg-white p-4 shadow-2xl transition-all duration-300 hover:scale-105 hover:border-[var(--color-primary)]"
+                                >
+                                  <div className="relative h-12 w-12 overflow-hidden rounded-xl bg-white sm:h-20 sm:w-20">
+  <Image
+    src="/images/belliss.jpeg"
+    alt="Scan FundsIndia QR Code to Invest Online - Bellis Capital"
+    fill
+    sizes="80px"
+    className="object-contain"
+  />
+</div>
+                                  <div className="mt-3 text-center">
+                                    <span className="inline-flex items-center gap-1 text-[11px] font-bold text-[var(--color-dark)] group-hover:text-[var(--color-primary)]">
+                                      Scan with Phone Camera
+                                      <ArrowUpRight size={12} />
+                                    </span>
+                                    <p className="text-[9px] font-semibold text-slate-500">
+                                      Continue to Finfinity
+                                    </p>
+                                  </div>
+                                </a>
+                </div>
               </div>
             </div>
           </div>
